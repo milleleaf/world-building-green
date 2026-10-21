@@ -8,7 +8,7 @@ import json, os
 from huggingface_hub import HfApi, batch_bucket_files, create_bucket
 import manifest, sources
 
-REPO = 'alreadyopen/world-building-green'
+REPO = 'milleleaf/world-building-green'
 DATASET_FILES = ['index.json', 'building-green.json', 'building-green.xlsx']
 BUCKET_FILES = ['index.json', 'building-green.json']                   # the map reads the JSON
 KAGGLE = ('helenkwok/world-building-green', 'AlreadyOpen: Building Green (World Bank)')            # mirrored by kaggle_mirror.py (title 6-50 chars)
