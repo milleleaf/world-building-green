@@ -17,7 +17,7 @@ CITE = ('World Bank. 2025. Unlocking Efficiency: The Global Landscape of Buildin
 def main():
     os.makedirs(sources.OUT, exist_ok=True)
     xlsx = os.path.join(sources.OUT, 'building-green.xlsx')
-    req = urllib.request.Request(URL, headers={'User-Agent': 'AlreadyOpen world-building-green (https://github.com/milleleaf/world-building-green)'})
+    req = urllib.request.Request(URL, headers={'User-Agent': 'Milleleaf world-building-green (https://github.com/milleleaf/world-building-green)'})
     open(xlsx, 'wb').write(urllib.request.urlopen(req, timeout=120).read())
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
     names = {c: n for c, n in list(wb['Indicator Codes'].iter_rows(values_only=True))[1:] if c}

@@ -11,7 +11,7 @@ import manifest, sources
 REPO = 'milleleaf/world-building-green'
 DATASET_FILES = ['index.json', 'building-green.json', 'building-green.xlsx']
 BUCKET_FILES = ['index.json', 'building-green.json']                   # the map reads the JSON
-KAGGLE = ('helenkwok/world-building-green', 'AlreadyOpen: Building Green (World Bank)')            # mirrored by kaggle_mirror.py (title 6-50 chars)
+KAGGLE = ('helenkwok/world-building-green', 'Milleleaf: Building Green (World Bank)')            # mirrored by kaggle_mirror.py (title 6-50 chars)
 
 def main():
     o = lambda f: os.path.join(sources.OUT, f); idx = json.load(open(o('index.json')))
